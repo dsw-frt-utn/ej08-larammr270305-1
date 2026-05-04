@@ -8,7 +8,7 @@ namespace Dsw2026Ej8.PROBLEMA_UNO
     {
         public static string ObtenerEtiquetaProducto(long code, string description, decimal price)
         {
-            return $"[{code}] {description}, {FormatearPrecio(price)}";
+            return $"[{code}] - {description} - {FormatearPrecio(price)}";
         }
     }
 }
