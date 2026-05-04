@@ -21,6 +21,17 @@ namespace Dsw2026Ej8
             ProblemaTres.Product prod = new ProblemaTres.Product("Valor original.");
             Console.WriteLine($"{probTres.CompararCopias(10, prod)}");
 
+            //testeo del cuarto problema
+            Console.WriteLine("Problema 4:");
+            //caso 3 notas cargadas
+            ProblemaCuatro.Problema4 casoUno = new ProblemaCuatro.Problema4();
+            Console.WriteLine($"Caso con tres notas cargadas: {casoUno.CalcularPromedio(7, 10, 5)}");
+            //caso 0 notas cargadas
+            ProblemaCuatro.Problema4 casoDos = new ProblemaCuatro.Problema4();
+            Console.WriteLine($"Caso con cero notas cargadas: {casoDos.CalcularPromedio(null, null, null)}");
+
+
         }
+
     }
 }
