@@ -30,7 +30,13 @@ namespace Dsw2026Ej8
             ProblemaCuatro.Problema4 casoDos = new ProblemaCuatro.Problema4();
             Console.WriteLine($"Caso con cero notas cargadas: {casoDos.CalcularPromedio(null, null, null)}");
 
-
+            //testeo del quinto problema
+            Console.WriteLine("Problema 5:");
+            ProblemaCinco.Problema5 probCinco = new ProblemaCinco.Problema5();
+            ProblemaCinco.Sale retail = new ProblemaCinco.RetailSale { Amount = 100m };
+            ProblemaCinco.Sale wholesale = new  ProblemaCinco.WholesaleSale { Amount = 100m };
+            Console.WriteLine($"Caso sin descuento: {probCinco.ObtenerImporteFinal(retail)}");
+            Console.WriteLine($"Caso con descuento: {probCinco.ObtenerImporteFinal(wholesale)}");
         }
 
     }
