@@ -37,6 +37,11 @@ namespace Dsw2026Ej8
             ProblemaCinco.Sale wholesale = new  ProblemaCinco.WholesaleSale { Amount = 100m };
             Console.WriteLine($"Caso sin descuento: {probCinco.ObtenerImporteFinal(retail)}");
             Console.WriteLine($"Caso con descuento: {probCinco.ObtenerImporteFinal(wholesale)}");
+
+            //testeo del sexto problema
+            Console.WriteLine("Problema 6:");
+            ProblemaSeis.Problema6 probSeis = new ProblemaSeis.Problema6();
+            Console.WriteLine($"Codigo normalizado: 'ab 1123 x': {probSeis.NormalizarCodigoProducto("ab 123 x")}");
         }
 
     }
